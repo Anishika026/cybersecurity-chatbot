@@ -154,23 +154,4 @@ The application will launch in your browser.
 - Automated security recommendations.
 - Integration with external threat detection systems.
 
-## 🔒 Disclaimer
 
-NEURO SHIELD is developed for educational, research, and cybersecurity awareness purposes. AI-generated responses may require independent verification. The chatbot does not replace professional cybersecurity investigation or incident response.
-
-## 👩‍💻 Developed By
-
-**Anishika M**
-
-Artificial Intelligence and Data Science
-
-**Areas of Interest:**
-- Artificial Intelligence
-- Machine Learning
-- Cybersecurity
-- Generative AI
-- AI-Powered Security Solutions
-
----
-
-⭐ If you find NEURO SHIELD interesting, don't forget to star the repository!
